@@ -1,6 +1,6 @@
 {
   "name": "context-wiki",
-  "version": "0.3.26",
+  "version": "0.3.27",
   "description": "A persistent markdown wiki plus an AI-factory layer (budgeted persona teams, idempotent session close, human-gated self-improvement) for Claude Code.",
   "author": {
     "name": "Pranay Narain Agrawal",
@@ -15,5 +15,6 @@
     "karpathy",
     "context-wiki"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png"
 }
