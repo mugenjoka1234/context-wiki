@@ -1,0 +1,19 @@
+{
+  "name": "context-wiki",
+  "version": "0.3.26",
+  "description": "A persistent markdown wiki plus an AI-factory layer (budgeted persona teams, idempotent session close, human-gated self-improvement) for Claude Code.",
+  "author": {
+    "name": "Pranay Narain Agrawal",
+    "url": "https://pranaynagrawal.com/"
+  },
+  "homepage": "https://pranaynagrawal.com/",
+  "repository": "https://github.com/mugenjoka1234/context-wiki",
+  "keywords": [
+    "research",
+    "wiki",
+    "knowledge-base",
+    "karpathy",
+    "context-wiki"
+  ],
+  "license": "MIT"
+}
